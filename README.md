@@ -2,6 +2,12 @@
 
 > Python library for communicating with PineTime watches running Infinitime firmware
 
+## Installation
+
+```bash
+uv add pyinfinitime
+```
+
 ## Usage examples
 
 ```python
